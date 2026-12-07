@@ -1,0 +1,23 @@
+# segundos: 103.1
+[
+{"id":61,"vento_dir":320,"vento_kt":2,"rajada_kt":null,"visibilidade_m":9999,"tempo":"BCFG","camada1_cob":"FEW","camada1_ft":200,"teto_ft":null,"temp_c":19,"orvalho_c":18,"qnh_hpa":1011,"condicao_visual":"VMC"},
+{"id":62,"vento_dir":120,"vento_kt":4,"rajada_kt":null,"visibilidade_m":300,"tempo":"FG","camada1_cob":"BKN","camada1_ft":100,"teto_ft":100,"temp_c":21,"orvalho_c":21,"qnh_hpa":1016,"condicao_visual":"IMC"},
+{"id":63,"vento_dir":300,"vento_kt":3,"rajada_kt":13,"visibilidade_m":3000,"tempo":"TSRA","camada1_cob":"BKN","camada1_ft":400,"teto_ft":400,"temp_c":21,"orvalho_c":21,"qnh_hpa":1016,"condicao_visual":"IMC"},
+{"id":64,"vento_dir":270,"vento_kt":10,"rajada_kt":null,"visibilidade_m":9999,"tempo":"-RA","camada1_cob":"BKN","camada1_ft":1100,"teto_ft":1100,"temp_c":23,"orvalho_c":21,"qnh_hpa":1019,"condicao_visual":"IMC"},
+{"id":65,"vento_dir":null,"vento_kt":2,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"BKN","camada1_ft":1000,"teto_ft":1000,"temp_c":22,"orvalho_c":21,"qnh_hpa":1018,"condicao_visual":"IMC"},
+{"id":66,"vento_dir":290,"vento_kt":5,"rajada_kt":null,"visibilidade_m":9999,"tempo":"-RA","camada1_cob":"BKN","camada1_ft":1300,"teto_ft":1300,"temp_c":22,"orvalho_c":19,"qnh_hpa":1013,"condicao_visual":"IMC"},
+{"id":67,"vento_dir":140,"vento_kt":6,"rajada_kt":null,"visibilidade_m":8000,"tempo":null,"camada1_cob":"FEW","camada1_ft":200,"teto_ft":300,"temp_c":22,"orvalho_c":21,"qnh_hpa":1014,"condicao_visual":"IMC"},
+{"id":68,"vento_dir":130,"vento_kt":6,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"BKN","camada1_ft":400,"teto_ft":400,"temp_c":20,"orvalho_c":19,"qnh_hpa":1017,"condicao_visual":"IMC"},
+{"id":69,"vento_dir":120,"vento_kt":8,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"BKN","camada1_ft":1000,"teto_ft":1000,"temp_c":17,"orvalho_c":15,"qnh_hpa":1021,"condicao_visual":"IMC"},
+{"id":70,"vento_dir":300,"vento_kt":6,"rajada_kt":null,"visibilidade_m":4000,"tempo":"-RA","camada1_cob":"BKN","camada1_ft":1300,"teto_ft":1300,"temp_c":22,"orvalho_c":21,"qnh_hpa":1015,"condicao_visual":"IMC"},
+{"id":71,"vento_dir":160,"vento_kt":7,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"BKN","camada1_ft":1000,"teto_ft":1000,"temp_c":14,"orvalho_c":11,"qnh_hpa":1021,"condicao_visual":"IMC"},
+{"id":72,"vento_dir":150,"vento_kt":5,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"BKN","camada1_ft":1300,"teto_ft":1300,"temp_c":19,"orvalho_c":16,"qnh_hpa":1019,"condicao_visual":"IMC"},
+{"id":73,"vento_dir":330,"vento_kt":4,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"BKN","camada1_ft":1200,"teto_ft":1200,"temp_c":24,"orvalho_c":21,"qnh_hpa":1016,"condicao_visual":"IMC"},
+{"id":74,"vento_dir":300,"vento_kt":3,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"FEW","camada1_ft":1100,"teto_ft":1300,"temp_c":22,"orvalho_c":21,"qnh_hpa":1016,"condicao_visual":"IMC"},
+{"id":75,"vento_dir":150,"vento_kt":6,"rajada_kt":null,"visibilidade_m":800,"tempo":"FG","camada1_cob":"BKN","camada1_ft":500,"teto_ft":500,"temp_c":20,"orvalho_c":19,"qnh_hpa":1019,"condicao_visual":"IMC"},
+{"id":76,"vento_dir":220,"vento_kt":8,"rajada_kt":null,"visibilidade_m":8000,"tempo":"VCSH","camada1_cob":"BKN","camada1_ft":1000,"teto_ft":1000,"temp_c":20,"orvalho_c":16,"qnh_hpa":1020,"condicao_visual":"IMC"},
+{"id":77,"vento_dir":130,"vento_kt":3,"rajada_kt":null,"visibilidade_m":4000,"tempo":"BCFG","camada1_cob":null,"camada1_ft":null,"teto_ft":null,"temp_c":20,"orvalho_c":19,"qnh_hpa":1016,"condicao_visual":"IMC"},
+{"id":78,"vento_dir":330,"vento_kt":7,"rajada_kt":null,"visibilidade_m":2600,"tempo":"RA","camada1_cob":"FEW","camada1_ft":500,"teto_ft":1100,"temp_c":22,"orvalho_c":21,"qnh_hpa":1015,"condicao_visual":"IMC"},
+{"id":79,"vento_dir":300,"vento_kt":9,"rajada_kt":null,"visibilidade_m":6000,"tempo":"-RA","camada1_cob":"BKN","camada1_ft":1000,"teto_ft":1000,"temp_c":22,"orvalho_c":20,"qnh_hpa":1011,"condicao_visual":"IMC"},
+{"id":80,"vento_dir":340,"vento_kt":9,"rajada_kt":null,"visibilidade_m":9999,"tempo":null,"camada1_cob":"BKN","camada1_ft":1300,"teto_ft":1300,"temp_c":23,"orvalho_c":21,"qnh_hpa":1019,"condicao_visual":"IMC"}
+]

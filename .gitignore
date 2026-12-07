@@ -1,0 +1,13 @@
+# dados baixados e arquivos gerados (refaça com o comando do README)
+cache/
+saida/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Excel aberto
+~$*.xlsx
