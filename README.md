@@ -1,8 +1,10 @@
-# METAR App
+# METAR Pipeline
+
+Pipeline que baixa e decodifica METAR em planilha, com dataset SBGO 2016-2025 e experimento: a LLM decodifica METAR certo?
+
+Repositório fruto do trabalho da disciplina de IA generativa do mestrado em Engenharia de Transportes (PPGET/UFG).
 
 Coleta os METAR de um aeródromo num período de anos, separa cada grupo do código em uma coluna e gera uma planilha pronta para análise.
-
-Projeto final da disciplina de IA generativa do PPGET/UFG, em fase de MVP.
 
 > **Uso acadêmico e informativo, não operacional.** Os dados vêm de serviços gratuitos sem garantia. Não use para planejar voos.
 
