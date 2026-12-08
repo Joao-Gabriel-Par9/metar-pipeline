@@ -143,6 +143,12 @@ python experiment/experiment.py avaliar
 
 O `llm` precisa do Hermes instalado (caminho no topo do script) e retoma de onde parou. Os resultados ficam em `experiment/results.xlsx`.
 
+## Uso de IA neste projeto
+
+O código do pipeline e o gabarito do experimento foram escritos com ajuda do Claude (Anthropic). As regras de decodificação e de limpeza estão explícitas no código e cobertas pelos testes em `tests/`, para que qualquer pessoa possa revisá-las e reproduzir os resultados.
+
+No experimento, o modelo testado é outro (Nemotron 3.5 Super, NVIDIA, chamado pelo agente Hermes), para evitar viés de autoavaliação. A revisão do Hermes está em `experiment/validation_report.md`, e a auditoria manual do autor, em `experiment/human_check.xlsx`.
+
 ## Próximos passos
 
 Gráficos (rosa dos ventos, mapa de calor hora × mês), porcentagem do tempo abaixo dos mínimos, vento cruzado pelo Anexo 14, relatório escrito com IA conferido contra o dataset, e repetir o experimento com outros modelos e aeroportos.
